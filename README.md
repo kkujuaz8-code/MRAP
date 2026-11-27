@@ -51,3 +51,12 @@ src/main/resources
 ├── static/css/style.css        # 스타일시트
 ├── static/js/app.js            # 비동기 API 통신 및 UI 제어 스크립트
 └── application-template.yml    # 환경 설정 템플릿
+---
+
+## 4. 로컬 실행 방법
+
+1. `src/main/resources/application-template.yml` 파일을 복사하여 같은 경로에 `application.yml`을 생성합니다.
+2. `application.yml` 내부에 DB 접속 정보(TiDB Cloud/MySQL), JWT 시크릿 키, Finnhub 및 Alpha Vantage API 키를 입력합니다.
+3. 프로젝트 루트에서 아래 명령어로 애플리케이션을 실행한 뒤 `http://localhost:8080`으로 접속합니다.
+
+    ./gradlew bootRun
