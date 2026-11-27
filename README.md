@@ -52,7 +52,7 @@ src/main/resources
 ├── static/js/app.js            # 비동기 API 통신 및 UI 제어 스크립트
 └── application-template.yml    # 환경 설정 템플릿
 ---
-
+```
 ## 4. 로컬 실행 방법
 
 1. `src/main/resources/application-template.yml` 파일을 복사하여 같은 경로에 `application.yml`을 생성합니다.
